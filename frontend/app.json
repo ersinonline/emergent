@@ -3,7 +3,7 @@
     "name": "multi-marketplace-app",
     "slug": "multi-marketplace-app",
     "scheme": "multi-marketplace-app",
-    "sdkVersion": "51.0.0",
+
     "platforms": ["ios", "android", "web"],
     "entryPoint": "./App.tsx",
     "web": {

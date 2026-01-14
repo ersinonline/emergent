@@ -1,3 +1,4 @@
+import './global.css'
 import { NavigationContainer } from '@react-navigation/native'
 import { createNativeStackNavigator } from '@react-navigation/native-stack'
 import { SafeAreaView } from 'react-native-safe-area-context'
@@ -9,9 +10,7 @@ import ResetPasswordScreen from './src/screens/auth/ResetPasswordScreen'
 import HomeScreen from './src/screens/HomeScreen'
 import TrendyolConnectScreen from './src/screens/trendyol/TrendyolConnectScreen'
 import TrendyolTabs from './src/screens/trendyol/TrendyolTabs'
-import { initializeFirebaseClient } from './src/services/firebase'
 
-initializeFirebaseClient()
 
 const Stack = createNativeStackNavigator()
 
