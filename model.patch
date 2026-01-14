@@ -1,0 +1,13 @@
+diff --git a/node-backend/src/routes/trendyol.ts b/node-backend/src/routes/trendyol.ts
+index 20bbabc..05f2a78 100644
+--- a/node-backend/src/routes/trendyol.ts
++++ b/node-backend/src/routes/trendyol.ts
+@@ -19,7 +19,7 @@ const getTrendyolClient = (storeId: string): TrendyolClient => {
+ // Products
+ router.get('/:storeId/products', authenticate, async (req: AuthRequest, res: Response) => {
+   try {
+-    const { storeId } = req.params;
++    const storeId = req.params.storeId as string;
+     const client = getTrendyolClient(storeId);
+     
+     // Mock data for now

@@ -1,0 +1,21 @@
+{
+  "name": "emergent-multi-marketplace",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "start": "cd frontend && npx expo start",
+    "web": "cd frontend && npx expo start --web",
+    "ios": "cd frontend && npx expo run:ios",
+    "android": "cd frontend && npx expo run:android"
+  },
+  "dependencies": {
+    "expo": "^54.0.31",
+    "nativewind": "^4.2.1",
+    "tailwindcss": "^3.4.19"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "typescript": "~5.9.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "emergent-multi-marketplace",
+    "slug": "emergent-multi-marketplace",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "entryPoint": "./frontend/App.js",
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1bd8d799-7d90-4aa1-86af-a1c9e3d33f33"
+      }
+    }
+  }
+}
